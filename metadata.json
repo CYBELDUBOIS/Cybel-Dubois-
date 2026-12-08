@@ -1,0 +1,6 @@
+{
+  "name": "Caisse Mutuelle Conseil (CMC)",
+  "description": "Plateforme numérique officielle de Caisse Mutuelle Conseil (CMC) au Congo-Brazzaville : Conseil financier, Ristourne multi-groupes, CRM & Closing, Académie e-learning, Économie numérique et Comptabilité analytique.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
